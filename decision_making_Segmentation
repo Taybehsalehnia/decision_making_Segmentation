@@ -1,0 +1,68 @@
+# Machine Learning–Metaheuristic-Based Decision-Making System for Multilevel Image Thresholding
+
+## Overview
+
+This repository contains the MATLAB implementation of a novel **Machine Learning–Metaheuristic-Based Decision-Making System (DMS)** for multilevel image thresholding and image segmentation.
+
+The proposed approach integrates statistical image features, Principal Component Analysis (PCA), and machine learning classifiers (KNN and SVM) to intelligently evaluate and prioritize metaheuristic optimization algorithms.
+
+The proposed DMS combines the results of three metaheuristic algorithms:
+
+- African Vultures Optimization Algorithm (AVOA)
+- Moth-Flame Optimization (MFO)
+- Whale Optimization Algorithm (WOA)
+
+The algorithms optimize the Otsu objective function to determine optimal multilevel thresholds. Their results are then combined using an intelligent priority-weighting mechanism based on fitness values, quality criteria, and algorithm priorities.
+
+## Compared Algorithms
+
+The proposed method is evaluated against the following metaheuristic algorithms:
+
+- MFO
+- AO
+- AOA-HHO
+- AOA
+- GOA
+- HHO
+- AVOA
+- WOA
+
+## Requirements
+
+- MATLAB
+- Required MATLAB functions and optimization algorithm implementations included in this repository.
+
+## How to Run
+
+To execute the proposed method, run the following main MATLAB script:
+
+```matlab
+MAIN_FINAL_DMS
+```
+
+The main script calls the proposed decision-making function:
+
+```matlab
+decision_making_Segmentation
+```
+
+**Note:** Run `MAIN_FINAL_DMS` as the entry point of the project.
+
+## Proposed Method
+
+The main steps of the proposed framework are:
+
+1. Grayscale image conversion and normalized histogram computation.
+2. Extraction of statistical features (Entropy, Contrast, Skewness, and Kurtosis).
+3. Feature dimensionality reduction using PCA.
+4. Performance prediction using KNN and SVM classifiers.
+5. Intelligent prioritization and weighted combination of metaheuristic optimization results.
+6. Multilevel image thresholding using the Otsu objective function.
+
+## Citation
+
+If you use this code in your research, please cite the corresponding research article.
+
+## License
+
+Please refer to the repository license for terms of use.
